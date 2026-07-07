@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <!-- Bed icon SVG -->
+  <path d="M128 320V192C128 174.327 142.327 160 160 160H224C241.673 160 256 174.327 256 192V320M256 320V192C256 174.327 270.327 160 288 160H352C369.673 160 384 174.327 384 192V320M128 320V352M128 320H384M384 320V352M128 256H384" stroke="#F59E0B" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

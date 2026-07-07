@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand - Light Mode */
+  --ink-navy: #0F172A;
+  --paper: #F8FAFC;
+  --marigold: #F59E0B;
+  --marigold-deep: #D97706;
+  --stub-line: #E2E8F0;
+
+  /* Functional (BED MAP ONLY) */
+  --bed-available: #10B981;
+  --bed-occupied: #EF4444;
+  --bed-reserved: #F59E0B;
+  --bed-maintenance: #6B7280;
+  --bed-selected: #3B82F6;
+
+  /* Neutrals */
+  --ink-60: #64748B;
+  --ink-30: #CBD5E1;
+  --hairline: #E2E8F0;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.05);
+}
+
+* {
+  @apply m-0 p-0 box-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink-navy);
+  font-feature-settings: 'rlig' 1, 'calt' 1;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
