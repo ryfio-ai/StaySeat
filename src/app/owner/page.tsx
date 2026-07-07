@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { createServerSupabase } from '@/lib/supabase/server'
 import { getOwnerProperties, getOwnerEnquiries } from '@/lib/queries'
 import { redirect } from 'next/navigation'

@@ -1,4 +1,4 @@
-import { createServerSupabase } from '@/lib/supabase/server';
+export const dynamic = 'force-dynamic'\nimport { createServerSupabase } from '@/lib/supabase/server';
 import { NextRequest, NextResponse } from 'next/server';
 import { BedMapData } from '@/components/bed-map/types';
 

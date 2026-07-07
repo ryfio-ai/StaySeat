@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 import { createServerSupabase } from '@/lib/supabase/server'
 import { getUserFavorites } from '@/lib/queries'
 import { PropertyGrid } from '@/components/ui/PropertyGrid'
