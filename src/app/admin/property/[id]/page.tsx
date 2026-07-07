@@ -7,6 +7,8 @@ import PropertyDetailClient from '@/app/property/[id]/PropertyDetailClient'
 import Link from 'next/link'
 import { ArrowLeft, CheckCircle2, XCircle } from 'lucide-react'
 
+export const dynamic = 'force-dynamic'
+
 interface AdminPropertyReviewProps {
   params: {
     id: string

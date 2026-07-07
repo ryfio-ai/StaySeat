@@ -4,6 +4,8 @@ import { getPropertyReviews } from '@/lib/queries/reviews'
 import { createServerSupabase } from '@/lib/supabase/server'
 import PropertyDetailClient from './PropertyDetailClient'
 
+export const dynamic = 'force-dynamic'
+
 interface PropertyPageProps {
   params: {
     id: string
