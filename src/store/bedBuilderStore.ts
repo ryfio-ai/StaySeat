@@ -167,7 +167,7 @@ export const useBedBuilderStore = create<BedBuilderState>((set, get) => ({
   },
 
   commitDrag: () => {
-    const { dragState, get: storeGet } = get() as any;
+    const { dragState } = get() as any;
     if (!dragState.isDragging || !dragState.itemId) return;
 
     // We'd add snap to grid and collision detection here

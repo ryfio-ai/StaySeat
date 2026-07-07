@@ -4,7 +4,7 @@ import { useEffect } from 'react'
 import { supabase } from '@/lib/supabase/client'
 import { useBedBuilderStore } from '@/store/bedBuilderStore'
 import { useToast } from '@/components/ui/ToastProvider'
-import { Bed } from '@/types/bed-builder'
+
 
 export function useRealtimeBedSync(propertyId: string) {
   const { updateBed, floors } = useBedBuilderStore()

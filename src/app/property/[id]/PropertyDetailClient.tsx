@@ -42,7 +42,7 @@ export default function PropertyDetailClient({ property, initialBedMap, isFavori
       id: f.id,
       propertyId: f.property_id,
       name: f.floor_name,
-      order: f.floor_number,
+      order: f.floor_order,
       width: 1200, // Default width for SVG canvas
       height: 800,
       rooms: f.rooms.map(r => ({

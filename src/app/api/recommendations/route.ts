@@ -40,7 +40,7 @@ export async function POST(req: Request) {
     const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY!
     const supabase = createClient<Database>(supabaseUrl, supabaseKey)
 
-    const { data: properties, error } = await supabase.rpc('match_properties', {
+    const { data: properties, error } = await (supabase.rpc as any)('match_properties', {
       query_embedding: embedding,
       match_threshold: 0.2, // Minimum similarity score
       match_count: 10, // Return top 10 matches

@@ -284,5 +284,15 @@ export type Database = {
         }
       }
     }
+    Functions: {
+      match_properties: {
+        Args: {
+          query_embedding: string | number[] | any
+          match_threshold: number
+          match_count: number
+        }
+        Returns: any[]
+      }
+    }
   }
 }

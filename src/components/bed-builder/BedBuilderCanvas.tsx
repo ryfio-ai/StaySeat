@@ -1,12 +1,11 @@
 'use client'
 
-import React, { useRef, useState, useEffect } from 'react'
-import { motion, useMotionValue } from 'framer-motion'
+import React, { useRef, useState } from 'react'
 import { useBedBuilderStore } from '@/store/bedBuilderStore'
 import { Bed, Room } from '@/types/bed-builder'
 
 export function BedBuilderCanvas({ isOwner = true, onBedClick }: { isOwner?: boolean, onBedClick?: (bed: Bed) => void }) {
-  const { floors, activeFloorId, toolMode, dragState, setDragState, commitDrag, selectedId } = useBedBuilderStore()
+  const { floors, activeFloorId, toolMode, dragState, setDragState, commitDrag } = useBedBuilderStore()
   const svgRef = useRef<SVGSVGElement>(null)
   
   const [zoom, setZoom] = useState(1)
@@ -122,7 +121,7 @@ export function BedBuilderCanvas({ isOwner = true, onBedClick }: { isOwner?: boo
   )
 }
 
-function RoomNode({ room, isOwner }: { room: Room, isOwner: boolean }) {
+function RoomNode({ room }: { room: Room, isOwner: boolean }) {
   return (
     <g transform={`translate(${room.x}, ${room.y})`}>
       <rect width={room.width} height={room.height} fill="transparent" stroke="var(--ink-30)" strokeWidth="2" />

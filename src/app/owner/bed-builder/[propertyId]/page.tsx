@@ -11,7 +11,7 @@ import { ArrowLeft } from 'lucide-react'
 import Link from 'next/link'
 
 export default function OwnerBedBuilderPage({ params }: { params: { propertyId: string } }) {
-  const { floors, saveHistory, setActiveFloor } = useBedBuilderStore()
+  const { floors, saveHistory } = useBedBuilderStore()
   
   useRealtimeBedSync(params.propertyId)
 
